@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Product Landing Page</title>
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <!-- Navigation/Header -->
@@ -21,5 +22,40 @@
       <a class="order-button" href="#order">Order Now</a>
     </div>
   </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-container">
+        <div class="hero-content">
+          <p class="hero-eyebrow">Made for your everyday needs</p>
+          <h1 id="hero-title">Discover a better way to enjoy <span>Your Product</span>.</h1>
+          <p class="hero-description">
+            Your Product is a simple, reliable choice for people who want more
+            quality and convenience in their day.
+          </p>
+
+          <div class="hero-actions">
+            <a class="hero-order-button" href="#order">Order Now</a>
+            <!-- Replace this link with your business WhatsApp number before publishing. -->
+            <a class="hero-whatsapp-button" href="https://wa.me/" target="_blank" rel="noopener">
+              WhatsApp Us
+            </a>
+          </div>
+        </div>
+
+        <!--
+          Product image placeholder: add your image to images/product-image.jpg,
+          then replace this div with an img element.
+        -->
+        <figure class="hero-visual" aria-label="Placeholder for your product image">
+          <div class="image-placeholder" role="img" aria-label="Your product image goes here">
+            <span>PRODUCT IMAGE</span>
+            <small>Add your image to images/product-image.jpg</small>
+          </div>
+        </figure>
+      </div>
+    </section>
+  </main>
 </body>
 </html>

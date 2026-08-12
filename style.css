@@ -74,6 +74,141 @@ body {
   background-color: #cf5e43;
 }
 
+/* Hero Section */
+.hero {
+  overflow: hidden;
+  background-color: #f7fbff;
+}
+
+.hero-container {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: clamp(40px, 7vw, 96px);
+  width: min(1120px, 100% - 40px);
+  min-height: 590px;
+  margin: 0 auto;
+  padding: 72px 0;
+}
+
+.hero-content {
+  max-width: 560px;
+}
+
+.hero-eyebrow {
+  margin: 0 0 16px;
+  color: #e76f51;
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  margin: 0;
+  color: #163a5f;
+  font-size: clamp(2.4rem, 5vw, 4.4rem);
+  line-height: 1.08;
+  letter-spacing: -0.04em;
+}
+
+.hero h1 span {
+  color: #e76f51;
+}
+
+.hero-description {
+  max-width: 510px;
+  margin: 24px 0 0;
+  color: #52606d;
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 32px;
+}
+
+.hero-order-button,
+.hero-whatsapp-button {
+  display: inline-block;
+  min-width: 150px;
+  padding: 14px 20px;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+}
+
+.hero-order-button {
+  color: #ffffff;
+  background-color: #e76f51;
+}
+
+.hero-order-button:hover,
+.hero-order-button:focus-visible {
+  background-color: #cf5e43;
+}
+
+.hero-whatsapp-button {
+  border-color: #163a5f;
+  color: #163a5f;
+  background-color: transparent;
+}
+
+.hero-whatsapp-button:hover,
+.hero-whatsapp-button:focus-visible {
+  color: #ffffff;
+  background-color: #163a5f;
+}
+
+.hero-order-button:focus-visible,
+.hero-whatsapp-button:focus-visible,
+.order-button:focus-visible,
+.main-nav a:focus-visible,
+.logo:focus-visible {
+  outline: 3px solid #f4a261;
+  outline-offset: 3px;
+}
+
+.hero-visual {
+  width: 100%;
+  margin: 0;
+}
+
+.image-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1 / 1;
+  min-height: 340px;
+  padding: 32px;
+  border: 2px dashed #91aac3;
+  border-radius: 18px;
+  color: #163a5f;
+  background: linear-gradient(135deg, #e3f0fa, #fdf4ef);
+  text-align: center;
+}
+
+.image-placeholder span {
+  font-size: clamp(1.2rem, 2vw, 1.6rem);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.image-placeholder small {
+  max-width: 220px;
+  margin-top: 12px;
+  color: #52606d;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
 /* On smaller screens, the links wrap neatly below the logo and button. */
 @media (max-width: 640px) {
   .nav-container {
@@ -93,4 +228,42 @@ body {
   .order-button {
     padding: 10px 14px;
   }
+
+  .hero-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    width: min(100% - 32px, 1120px);
+    min-height: auto;
+    padding: 56px 0;
+  }
+
+  .hero-content {
+    max-width: none;
+    text-align: center;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+
+  .hero-visual {
+    max-width: 460px;
+    justify-self: center;
+  }
+
+  .image-placeholder {
+    min-height: 280px;
+  }
+}
+
+@media (max-width: 380px) {
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .hero-order-button,
+  .hero-whatsapp-button {
+    width: 100%;
+  }
+}
 }
