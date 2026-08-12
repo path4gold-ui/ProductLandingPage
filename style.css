@@ -1,0 +1,96 @@
+/* Basic page reset */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #1f2933;
+  background-color: #ffffff;
+}
+
+/* Header */
+.site-header {
+  width: 100%;
+  border-bottom: 1px solid #e5e7eb;
+  background-color: #ffffff;
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  width: min(1120px, 100% - 40px);
+  min-height: 76px;
+  margin: 0 auto;
+}
+
+.logo {
+  color: #163a5f;
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  margin-left: auto;
+}
+
+.main-nav a {
+  color: #4b5563;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.main-nav a:hover,
+.main-nav a:focus-visible {
+  color: #163a5f;
+}
+
+.order-button {
+  display: inline-block;
+  padding: 12px 20px;
+  border-radius: 6px;
+  color: #ffffff;
+  background-color: #e76f51;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.order-button:hover,
+.order-button:focus-visible {
+  background-color: #cf5e43;
+}
+
+/* On smaller screens, the links wrap neatly below the logo and button. */
+@media (max-width: 640px) {
+  .nav-container {
+    flex-wrap: wrap;
+    gap: 16px;
+    width: min(100% - 32px, 1120px);
+    padding: 16px 0;
+  }
+
+  .main-nav {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .order-button {
+    padding: 10px 14px;
+  }
+}
