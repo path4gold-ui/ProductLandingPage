@@ -1,3 +1,71 @@
+const productPricing = {
+  bottle: 18000,
+  normalPack: 117000,
+  normalPackQuantity: 7,
+  promoPack: 135000,
+  promoPackQuantity: 9
+};
+
+// Replace this placeholder with your business WhatsApp number, including country code and no + sign.
+const whatsappNumber = "2347031965278";
+
+const formatNaira = (amount) => new Intl.NumberFormat("en-NG", {
+  style: "currency",
+  currency: "NGN",
+  minimumFractionDigits: 0,
+  maximumFractionDigits: 0
+}).format(amount);
+
+const orderOptions = {
+  bottle: {
+    price: productPricing.bottle,
+    quantity: "1 bottle",
+    message: () => `Hello, I would like to order 1 Bottle of Jigsimur at ${formatNaira(productPricing.bottle)}.`
+  },
+  "normal-pack": {
+    price: productPricing.normalPack,
+    quantity: `${productPricing.normalPackQuantity} bottles`,
+    message: () => `Hello, I would like to order the Normal Pack of ${productPricing.normalPackQuantity} bottles at ${formatNaira(productPricing.normalPack)}.`
+  },
+  "promo-pack": {
+    price: productPricing.promoPack,
+    quantity: `${productPricing.promoPackQuantity} bottles`,
+    message: () => `Hello, I would like to order the Promo Pack of ${productPricing.promoPackQuantity} bottles at ${formatNaira(productPricing.promoPack)}.`
+  }
+};
+
+document.querySelectorAll("[data-price]").forEach((element) => {
+  const option = orderOptions[element.dataset.price];
+
+  if (option) {
+    element.textContent = formatNaira(option.price);
+  }
+});
+
+document.querySelectorAll("[data-quantity]").forEach((element) => {
+  const option = orderOptions[element.dataset.quantity];
+
+  if (option) {
+    element.textContent = option.quantity;
+  }
+});
+
+document.querySelectorAll("[data-order-option]").forEach((button) => {
+  const option = orderOptions[button.dataset.orderOption];
+
+  button.addEventListener("click", (event) => {
+    event.preventDefault();
+
+    if (!option || whatsappNumber === "YOUR_WHATSAPP_NUMBER") {
+      window.alert("Please replace YOUR_WHATSAPP_NUMBER in script.js with your business WhatsApp number.");
+      return;
+    }
+
+    const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(option.message())}`;
+    window.open(whatsappUrl, "_blank", "noopener");
+  });
+});
+
 // Mobile menu: show or hide navigation links on small screens.
 const menuButton = document.querySelector(".menu-button");
 const mainNavigation = document.querySelector(".main-nav");

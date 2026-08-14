@@ -425,12 +425,147 @@ body {
   background-color: #cf5e43;
 }
 
+/* Pricing Section */
+.pricing {
+  background-color: #ffffff;
+}
+
+.pricing-container {
+  width: min(1120px, 100% - 40px);
+  margin: 0 auto;
+  padding: 96px 0;
+}
+
+.pricing-heading {
+  max-width: 650px;
+  margin-bottom: 40px;
+}
+
+.pricing-eyebrow {
+  margin: 0 0 12px;
+  color: #e76f51;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.pricing h2 {
+  margin: 0;
+  color: #163a5f;
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+}
+
+.pricing-heading > p:last-child {
+  margin: 18px 0 0;
+  color: #52606d;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.pricing-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 304px;
+  padding: 32px 28px 28px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background-color: #f7fbff;
+  box-shadow: 0 10px 24px rgb(22 58 95 / 6%);
+}
+
+.pricing-card h3 {
+  margin: 0;
+  color: #163a5f;
+  font-size: 1.25rem;
+  line-height: 1.35;
+}
+
+.pricing-price {
+  margin: 22px 0 0;
+  color: #163a5f;
+  font-size: clamp(2rem, 4vw, 2.65rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.pricing-quantity {
+  margin: 12px 0 0;
+  color: #52606d;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.pricing-order-button {
+  display: inline-block;
+  width: 100%;
+  margin-top: auto;
+  padding: 13px 18px;
+  border: 2px solid #163a5f;
+  border-radius: 6px;
+  color: #163a5f;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+}
+
+.pricing-order-button:hover,
+.pricing-order-button:focus-visible {
+  color: #ffffff;
+  background-color: #163a5f;
+}
+
+.pricing-card--promo {
+  position: relative;
+  border-color: #e76f51;
+  background-color: #fff8f5;
+  box-shadow: 0 14px 30px rgb(231 111 81 / 14%);
+}
+
+.pricing-badge {
+  position: absolute;
+  top: 0;
+  right: 24px;
+  margin: 0;
+  padding: 7px 12px;
+  border-radius: 0 0 6px 6px;
+  color: #ffffff;
+  background-color: #e76f51;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.pricing-card--promo .pricing-order-button {
+  border-color: #e76f51;
+  color: #ffffff;
+  background-color: #e76f51;
+}
+
+.pricing-card--promo .pricing-order-button:hover,
+.pricing-card--promo .pricing-order-button:focus-visible {
+  border-color: #cf5e43;
+  background-color: #cf5e43;
+}
+
 /* Tablet layout */
 @media (max-width: 850px) {
   .nav-container,
   .hero-container,
   .benefits-container,
-  .product-difference-container {
+  .product-difference-container,
+  .pricing-container {
     width: min(100% - 48px, 1120px);
   }
 
@@ -448,6 +583,14 @@ body {
 
   .product-difference-container {
     gap: 48px;
+  }
+
+  .pricing-grid {
+    gap: 16px;
+  }
+
+  .pricing-card {
+    padding: 28px 22px 24px;
   }
 }
 
@@ -531,6 +674,25 @@ body {
   .product-difference-image {
     max-width: 300px;
     max-height: 390px;
+  }
+
+  .pricing-container {
+    width: min(100% - 32px, 1120px);
+    padding: 72px 0;
+  }
+
+  .pricing-heading {
+    margin-bottom: 28px;
+  }
+
+  .pricing-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .pricing-card {
+    min-height: 260px;
+    padding: 28px 24px 24px;
   }
 
   .benefits-heading {
