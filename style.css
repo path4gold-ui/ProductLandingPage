@@ -661,6 +661,114 @@ body {
   background-color: #cf5e43;
 }
 
+/* Frequently Asked Questions Section */
+.faq {
+  background-color: #ffffff;
+}
+
+.faq-container {
+  width: min(850px, 100% - 40px);
+  margin: 0 auto;
+  padding: 96px 0;
+}
+
+.faq-heading {
+  max-width: 650px;
+  margin-bottom: 40px;
+}
+
+.faq-eyebrow {
+  margin: 0 0 12px;
+  color: #e76f51;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.faq h2 {
+  margin: 0;
+  color: #163a5f;
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+}
+
+.faq-heading > p:last-child {
+  margin: 18px 0 0;
+  color: #52606d;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.faq-list {
+  border-top: 1px solid #e5e7eb;
+}
+
+.faq-item {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.faq-item h3 {
+  margin: 0;
+}
+
+.faq-question {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 22px 4px;
+  border: 0;
+  color: #163a5f;
+  background-color: transparent;
+  font: inherit;
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.45;
+  text-align: left;
+  cursor: pointer;
+}
+
+.faq-question:hover,
+.faq-question:focus-visible {
+  color: #e76f51;
+}
+
+.faq-indicator {
+  display: grid;
+  width: 30px;
+  height: 30px;
+  flex: 0 0 30px;
+  place-items: center;
+  border-radius: 50%;
+  color: #e76f51;
+  background-color: #fff1ec;
+  font-size: 1.3rem;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.faq-indicator::before {
+  content: "+";
+}
+
+.faq-question[aria-expanded="true"] .faq-indicator::before {
+  content: "−";
+}
+
+.faq-answer {
+  padding: 0 48px 22px 4px;
+}
+
+.faq-answer p {
+  margin: 0;
+  color: #52606d;
+  font-size: 0.98rem;
+  line-height: 1.7;
+}
+
 /* Tablet layout */
 @media (max-width: 850px) {
   .nav-container,
@@ -668,7 +776,8 @@ body {
   .benefits-container,
   .product-difference-container,
   .pricing-container,
-  .how-to-order-container {
+  .how-to-order-container,
+  .faq-container {
     width: min(100% - 48px, 1120px);
   }
 
@@ -793,6 +902,11 @@ body {
     padding: 72px 0;
   }
 
+  .faq-container {
+    width: min(100% - 32px, 850px);
+    padding: 72px 0;
+  }
+
   .pricing-heading {
     margin-bottom: 28px;
   }
@@ -831,6 +945,19 @@ body {
 
   .how-to-order-button {
     margin-top: 28px;
+  }
+
+  .faq-heading {
+    margin-bottom: 28px;
+  }
+
+  .faq-question {
+    gap: 16px;
+    padding: 19px 0;
+  }
+
+  .faq-answer {
+    padding: 0 0 20px;
   }
 
   .benefits-heading {

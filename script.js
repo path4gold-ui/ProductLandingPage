@@ -50,6 +50,22 @@ document.querySelectorAll("[data-quantity]").forEach((element) => {
   }
 });
 
+document.querySelectorAll("[data-faq-price]").forEach((element) => {
+  const option = orderOptions[element.dataset.faqPrice];
+
+  if (option) {
+    element.textContent = formatNaira(option.price);
+  }
+});
+
+document.querySelectorAll("[data-faq-value]").forEach((element) => {
+  const value = productPricing[element.dataset.faqValue];
+
+  if (value !== undefined) {
+    element.textContent = value;
+  }
+});
+
 document.querySelectorAll("[data-order-option]").forEach((button) => {
   const option = orderOptions[button.dataset.orderOption];
 
@@ -63,6 +79,27 @@ document.querySelectorAll("[data-order-option]").forEach((button) => {
 
     const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(option.message())}`;
     window.open(whatsappUrl, "_blank", "noopener");
+  });
+});
+
+const faqQuestions = document.querySelectorAll(".faq-question");
+
+faqQuestions.forEach((question) => {
+  question.addEventListener("click", () => {
+    const answer = document.getElementById(question.getAttribute("aria-controls"));
+    const isExpanded = question.getAttribute("aria-expanded") === "true";
+
+    faqQuestions.forEach((otherQuestion) => {
+      const otherAnswer = document.getElementById(otherQuestion.getAttribute("aria-controls"));
+
+      otherQuestion.setAttribute("aria-expanded", "false");
+      otherAnswer.hidden = true;
+    });
+
+    if (!isExpanded) {
+      question.setAttribute("aria-expanded", "true");
+      answer.hidden = false;
+    }
   });
 });
 
