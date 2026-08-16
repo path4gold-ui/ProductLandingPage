@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Product Landing Page</title>
+  <title>Jigsimur Health Drink</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
@@ -24,7 +24,7 @@
         <a href="#contact">Contact</a>
       </nav>
 
-      <a class="order-button" href="#order">Order Now</a>
+      <a class="order-button" href="#pricing">Order Now</a>
     </div>
   </header>
 
@@ -40,9 +40,8 @@
           </p>
 
           <div class="hero-actions">
-            <a class="hero-order-button" href="#order">Order Now</a>
-            <!-- Replace this link with your business WhatsApp number before publishing. -->
-            <a class="hero-whatsapp-button" href="https://wa.me/" target="_blank" rel="noopener">
+            <a class="hero-order-button" href="#pricing">Order Now</a>
+            <a class="hero-whatsapp-button" data-order-option="general-inquiry" href="#">
               WhatsApp Us
             </a>
           </div>
@@ -114,7 +113,7 @@
     </section>
 
     <!-- Product Difference Section -->
-    <section class="product-difference" aria-labelledby="product-difference-title">
+    <section class="product-difference" id="about" aria-labelledby="product-difference-title">
       <div class="product-difference-container">
         <figure class="product-difference-visual">
           <img
@@ -157,13 +156,13 @@
             </article>
           </div>
 
-          <a class="product-difference-order-button" href="#order">Order Now</a>
+          <a class="product-difference-order-button" href="#pricing">Order Now</a>
         </div>
       </div>
     </section>
 
     <!-- Pricing Section -->
-    <section class="pricing" aria-labelledby="pricing-title">
+    <section class="pricing" id="pricing" aria-labelledby="pricing-title">
       <div class="pricing-container">
         <div class="pricing-heading">
           <p class="pricing-eyebrow">Choose your option</p>
@@ -232,7 +231,7 @@
           </li>
         </ol>
 
-        <a class="how-to-order-button" data-order-option="bottle" href="#">Order Now</a>
+        <a class="how-to-order-button" href="#pricing">Order Now</a>
       </div>
     </section>
 
@@ -317,6 +316,20 @@
               <p>Follow the storage instructions provided on the product label.</p>
             </div>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final Call to Action Section -->
+    <section class="final-cta" id="contact" aria-labelledby="final-cta-title">
+      <div class="final-cta-container">
+        <p class="final-cta-eyebrow">Ready to Get Started?</p>
+        <h2 id="final-cta-title">Get Jigsimur Today</h2>
+        <p>Choose the option that works for you and place your order through WhatsApp.</p>
+
+        <div class="final-cta-actions">
+          <a class="final-cta-order-button" href="#pricing">Order Now</a>
+          <a class="final-cta-whatsapp-button" data-order-option="general-inquiry" href="#">WhatsApp Us</a>
         </div>
       </div>
     </section>

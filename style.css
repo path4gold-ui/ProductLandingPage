@@ -1,4 +1,8 @@
 /* Basic page reset */
+html {
+  scroll-behavior: smooth;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -769,6 +773,83 @@ body {
   line-height: 1.7;
 }
 
+/* Final Call to Action Section */
+.final-cta {
+  color: #ffffff;
+  background-color: #163a5f;
+}
+
+.final-cta-container {
+  width: min(760px, 100% - 40px);
+  margin: 0 auto;
+  padding: 96px 0;
+  text-align: center;
+}
+
+.final-cta-eyebrow {
+  margin: 0 0 12px;
+  color: #f4a261;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.final-cta h2 {
+  margin: 0;
+  font-size: clamp(2.25rem, 4vw, 3.4rem);
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+}
+
+.final-cta-container > p:last-of-type {
+  max-width: 590px;
+  margin: 18px auto 0;
+  color: #dce8f2;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.final-cta-actions {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 32px;
+}
+
+.final-cta-order-button,
+.final-cta-whatsapp-button {
+  display: inline-block;
+  min-width: 142px;
+  padding: 13px 22px;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.final-cta-order-button {
+  color: #ffffff;
+  background-color: #e76f51;
+}
+
+.final-cta-order-button:hover,
+.final-cta-order-button:focus-visible {
+  background-color: #cf5e43;
+}
+
+.final-cta-whatsapp-button {
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+.final-cta-whatsapp-button:hover,
+.final-cta-whatsapp-button:focus-visible {
+  color: #163a5f;
+  background-color: #ffffff;
+}
+
 /* Tablet layout */
 @media (max-width: 850px) {
   .nav-container,
@@ -777,7 +858,8 @@ body {
   .product-difference-container,
   .pricing-container,
   .how-to-order-container,
-  .faq-container {
+  .faq-container,
+  .final-cta-container {
     width: min(100% - 48px, 1120px);
   }
 
@@ -907,6 +989,11 @@ body {
     padding: 72px 0;
   }
 
+  .final-cta-container {
+    width: min(100% - 32px, 760px);
+    padding: 72px 0;
+  }
+
   .pricing-heading {
     margin-bottom: 28px;
   }
@@ -958,6 +1045,14 @@ body {
 
   .faq-answer {
     padding: 0 0 20px;
+  }
+
+  .final-cta-actions {
+    flex-direction: column;
+    align-items: stretch;
+    max-width: 260px;
+    margin-right: auto;
+    margin-left: auto;
   }
 
   .benefits-heading {

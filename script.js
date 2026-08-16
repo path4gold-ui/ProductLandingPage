@@ -31,6 +31,9 @@ const orderOptions = {
     price: productPricing.promoPack,
     quantity: `${productPricing.promoPackQuantity} bottles`,
     message: () => `Hello, I would like to order the Promo Pack of ${productPricing.promoPackQuantity} bottles at ${formatNaira(productPricing.promoPack)}.`
+  },
+  "general-inquiry": {
+    message: () => "Hello, I would like to know more about Jigsimur and the available options."
   }
 };
 
@@ -79,6 +82,22 @@ document.querySelectorAll("[data-order-option]").forEach((button) => {
 
     const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(option.message())}`;
     window.open(whatsappUrl, "_blank", "noopener");
+  });
+});
+
+const finalCtaOrderButton = document.querySelector(".final-cta-order-button");
+
+if (finalCtaOrderButton) {
+  finalCtaOrderButton.addEventListener("click", (event) => {
+    event.preventDefault();
+    document.getElementById("pricing")?.scrollIntoView({ behavior: "smooth" });
+  });
+}
+
+document.querySelectorAll('a[href="#order"]').forEach((button) => {
+  button.addEventListener("click", (event) => {
+    event.preventDefault();
+    document.getElementById("pricing")?.scrollIntoView({ behavior: "smooth" });
   });
 });
 
