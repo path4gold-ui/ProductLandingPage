@@ -1031,6 +1031,113 @@ body {
   background-color: #ffffff;
 }
 
+/* Site Footer */
+.site-footer {
+  border-top: 1px solid #1c4570;
+  color: #dce8f2;
+  background-color: #0e2640;
+}
+
+.footer-container {
+  width: min(1120px, 100% - 40px);
+  margin: 0 auto;
+  padding: 64px 0 32px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.25fr;
+  gap: 48px;
+}
+
+.footer-logo {
+  display: inline-block;
+  color: #ffffff;
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+}
+
+.footer-logo:hover,
+.footer-logo:focus-visible {
+  color: #f4a261;
+}
+
+.footer-description {
+  max-width: 340px;
+  margin: 16px 0 0;
+  color: #a3bfd9;
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.footer-title {
+  margin: 0 0 20px;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.footer-links {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-links li {
+  margin-bottom: 12px;
+}
+
+.footer-links li:last-child {
+  margin-bottom: 0;
+}
+
+.footer-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #dce8f2;
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.footer-links a:hover,
+.footer-links a:focus-visible {
+  color: #f4a261;
+}
+
+.footer-links svg {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+}
+
+.footer-whatsapp-link svg {
+  color: #25d366;
+}
+
+.footer-social-link svg {
+  color: #f4a261;
+}
+
+.footer-bottom {
+  margin-top: 56px;
+  padding-top: 24px;
+  border-top: 1px solid #1c4570;
+  text-align: center;
+}
+
+.footer-copyright {
+  margin: 0;
+  color: #8daecf;
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
 /* Tablet layout */
 @media (max-width: 850px) {
   .nav-container,
@@ -1041,8 +1148,13 @@ body {
   .how-to-order-container,
   .testimonials-container,
   .faq-container,
-  .final-cta-container {
+  .final-cta-container,
+  .footer-container {
     width: min(100% - 48px, 1120px);
+  }
+
+  .footer-grid {
+    gap: 32px;
   }
 
   .hero-container {
@@ -1177,6 +1289,29 @@ body {
   .final-cta-container {
     width: min(100% - 32px, 760px);
     padding: 72px 0;
+  }
+
+  .footer-container {
+    width: min(100% - 32px, 1120px);
+    padding: 48px 0 24px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .footer-links li {
+    margin-bottom: 8px;
+  }
+
+  .footer-links a {
+    padding: 8px 0;
+    font-size: 1rem;
+  }
+
+  .footer-bottom {
+    margin-top: 40px;
   }
 
   .pricing-heading {
