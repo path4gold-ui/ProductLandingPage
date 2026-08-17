@@ -1138,6 +1138,44 @@ body {
   line-height: 1.5;
 }
 
+/* Back to Top Button */
+.back-to-top-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+.back-to-top-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 12px 24px;
+  border: 1px solid #1c4570;
+  border-radius: 6px;
+  color: #dce8f2;
+  background-color: rgba(255, 255, 255, 0.04);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.back-to-top-button:hover {
+  color: #ffffff;
+  background-color: #163a5f;
+  border-color: #f4a261;
+}
+
+.back-to-top-button:focus-visible {
+  color: #ffffff;
+  background-color: #163a5f;
+  border-color: #f4a261;
+  outline: 3px solid #f4a261;
+  outline-offset: 3px;
+}
+
 /* Tablet layout */
 @media (max-width: 850px) {
   .nav-container,

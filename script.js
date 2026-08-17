@@ -142,3 +142,12 @@ if (menuButton && mainNavigation) {
     });
   });
 }
+
+const backToTopButton = document.getElementById("back-to-top");
+
+if (backToTopButton) {
+  backToTopButton.addEventListener("click", (event) => {
+    event.preventDefault();
+    document.getElementById("home")?.scrollIntoView({ behavior: "smooth" });
+  });
+}
